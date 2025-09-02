@@ -767,6 +767,13 @@ namespace C_Linq
             #endregion
 
 
+            var res = ProductList.Where(x => x.UnitPrice < 100);
+
+            foreach (var item in res)
+            {
+                Console.WriteLine(item);
+            }
+
 
 
 
